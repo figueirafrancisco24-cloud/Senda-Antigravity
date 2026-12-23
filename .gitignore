@@ -1,0 +1,16 @@
+
+
+# Configuración privada y archivos locales de LumenCapital
+.env
+.env.*
+!.env.example
+node_modules/
+datos-locales/
+.lumen-backups/
+__pycache__/
+.DS_Store
+instalar_*.py
+suspender_*.py
+preparar_entrega_francisco.py
+probar_*.js
+respaldo-senda/
